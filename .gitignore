@@ -1,0 +1,20 @@
+# Playwright browser data (CONTAINS SENSITIVE GOOGLE SESSIONS)
+chrome-data/
+chrome-data-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Media/Artifacts
+*.png
+*.jpeg
+*.jpg
+last_error.png
+
+# IDEs
+.vscode/
+*.code-workspace
